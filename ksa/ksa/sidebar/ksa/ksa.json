@@ -1,0 +1,50 @@
+{
+ "app": "ksa",
+ "creation": "2026-11-26 22:38:04.227493",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "calculator-duotone",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "child": 0,
+   "collapsible": 1,
+   "hidden": 0,
+   "icon": "settings",
+   "indent": 0,
+   "is_default_module": 0,
+   "keep_closed": 0,
+   "label": "KSA VAT Setting",
+   "link_to": "KSA VAT Setting",
+   "link_type": "DocType",
+   "open_in_new_tab": 0,
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "added": 0,
+   "child": 0,
+   "collapsible": 1,
+   "hidden": 0,
+   "icon": "sheet",
+   "indent": 0,
+   "is_default_module": 0,
+   "keep_closed": 0,
+   "label": "KSA VAT",
+   "link_to": "KSA VAT",
+   "link_type": "Report",
+   "open_in_new_tab": 0,
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-11-26 22:38:04.227493",
+ "modified_by": "Administrator",
+ "module": "Ksa",
+ "name": "KSA",
+ "owner": "Administrator",
+ "sequence_id": 0.0,
+ "standard": 1,
+ "title": "KSA"
+}

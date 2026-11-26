@@ -1,0 +1,21 @@
+[project]
+name = "ksa"
+authors = [
+    { name = "8848 Digital LLP", email = "contact@8848digital.com" },
+]
+description = "Regional Compliance app for Saudi Arabia"
+requires-python = ">=3.14"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=16.0.0" # Installed and managed by bench.
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+# 16.50.0 is the first Frappe with the Dock and Sidebar DocTypes this app ships
+frappe = ">=16.50.0,<17.0.0"
+erpnext = ">=16.50.0,<17.0.0"

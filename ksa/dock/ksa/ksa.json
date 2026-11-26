@@ -1,0 +1,23 @@
+{
+ "app": "ksa",
+ "creation": "2026-11-26 22:38:04.227493",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "calculator-soft",
+   "link_to": "KSA",
+   "link_type": "Sidebar",
+   "title": "KSA"
+  }
+ ],
+ "modified": "2026-11-26 22:38:04.227493",
+ "modified_by": "Administrator",
+ "name": "ksa",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

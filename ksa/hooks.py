@@ -6,6 +6,17 @@ app_publisher = "8848 Digital LLP"
 app_description = "Regional Compliance app for Saudi Arabia"
 app_email = "contact@8848digital.com"
 app_license = "MIT"
+required_apps = ["frappe/erpnext"]
+
+# Apps screen: the apps list and the app switcher read this (Frappe v16 migration guide, "Changes to Navigation").
+# The Dock (dock/ksa/ksa.json) and the Sidebars (<module>/sidebar/...) of this app are shipped as records.
+add_to_apps_screen = [
+	{
+		"name": "ksa",
+		"title": "KSA",
+		"route": "/desk/ksa-vat-setting",
+	}
+]
 
 # Includes in <head>
 # ------------------
